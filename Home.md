@@ -62,9 +62,17 @@ When the reader has completed this code pattern, they will understand how to:
 
 ## Blog Title
 
+The popularity of Drupal meets the power of Kubernetes
+
 ## Blog Author
 
+Matt Langbehn
+
 ## Blog Content
+
+Drupal is one of the most popular content management frameworks available, and Kubernetes is a container orchestration powerhouse. This pattern combines these two free and open source tools to host a provider-agnostic website in the cloud.
+
+Thanks to Kubernetes, keeping up with Drupal's rapid release cycle is easily automatable. This allows simple security patches, and new features as soon as they are made available. With this pattern, it is also possible to modify a deployment to handle autoscaling, and load balancing (if your cluster supports it).
 
 # Links
 

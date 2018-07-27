@@ -20,7 +20,7 @@ By Matt Langbehn
 
 # Code
 
-* https://github.com/mlangbehn/drupal-on-kubernetes-sample
+* https://github.com/IBM/drupal-on-kubernetes-sample
 
 # Demo
 
